@@ -3,11 +3,9 @@ import request from "supertest";
 import app from "./server.js";
 
 describe("サーバーの自動テスト", () => {
-  // バックアップ
   const originalEnv = process.env;
 
   beforeEach(() => {
-    // テスト間の汚染を防ぐ
     process.env = { ...originalEnv };
   });
 
