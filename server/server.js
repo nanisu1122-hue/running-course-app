@@ -36,7 +36,6 @@ app.post("/api/route", async (req, res) => {
     location.longitude <= 180;
 
   const isValidDistance = [5, 8, 10].includes(numericDistance);
-  // isIntegerは整数か確認
   const isValidSeed = Number.isInteger(numericSeed) && numericSeed > 0;
 
   if (!isValidLocation || !isValidDistance || !isValidSeed) {

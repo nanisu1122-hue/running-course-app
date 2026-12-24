@@ -69,7 +69,7 @@ header {
   background: var(--app-surface);
   border: 1px solid var(--app-border);
   border-radius: var(--app-radius);
-  box-shadow: var(--app-shadow);/*順にx,y，ぼかし*/
+  box-shadow: var(--app-shadow);
 }
 
 .left-panel form h2 {
@@ -98,8 +98,8 @@ header {
 }
 
 .left-panel select:focus {/*疑似クラスの指定*/
-  outline: 2px solid var(--app-green-focus);/*要素の外周*/
-  outline-offset: 1px;/*外周との隙間*/
+  outline: 2px solid var(--app-green-focus);
+  outline-offset: 1px;
   border-color: #3fa66b;
 }
 
@@ -166,7 +166,7 @@ header {
   line-height: 135%;
 }
 
-.course-card h2:first-child {/*一番最初の要素*/
+.course-card h2:first-child {
   margin-bottom: 2px;
   color: var(--app-green-dark);
   font-size: 18px;
@@ -290,7 +290,7 @@ header {
     width: 100%;
   }
 
-  .detail-panel:has(.leaflet-container) {/*hasで条件分岐*/
+  .detail-panel:has(.leaflet-container) {
     display: grid;
   }
 

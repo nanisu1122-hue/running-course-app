@@ -43,9 +43,7 @@ function Map({
       style={{ height: "500px", width: "100%" }}
     >
       <TileLayer
-        // クレジット表示
         attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors | <a href="https://openrouteservice.org/">openrouteservice.org by HeiGIT</a>'
-        // {z} や {x} や {y} はLeafletが適切な値に置き換える。
         url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
       />
       <Polyline positions={routeCoordinates} />
